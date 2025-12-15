@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/escudo.jfif" type="image/x-icon">
+    <title>ATLETICO DE MADRID</title>
+</head>
+<body>
+  <!--Menus de la pagina con header y varios nav--> 
+  <header>
+    <nav class="l1">
+     <ul>
+        <li><a href="licenciatarios.html">licenciatarios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="workmanager.html">WorkManager</a></li>
+        <li><a href="retiro.html">Retiro</a></li>
+        <li><a href="suenacolchonero.html">Suena Colchonero</a></li>
+       </ul>
+    </nav>
+   <nav class="l2">
+     <img src="img/escudoatleti.png" alt="logo" id="logo">
+     <div class="titulo">
+      <span>Atletico</span>
+      <br>
+       <span>Madrid</span>
+     </div>
+     <!--Creacion de varias listas con ul y li-->
+      <ul class="menu-principal"> 
+        <li><a href="#">Abonados</a><i class="bi bi-person-check-fill"></i></li>  <!--Iconos importados de bootstrap-->
+        <li><a href="#">Boleteria</a><i class="bi bi-ticket"></i></li>
+        <li><a href="#">Escuela</a><i class="bi bi-houses-fill"></i></li>
+        <li><a href="#">Tienda</a><i class="bi bi-cart"></i></li>
+     </ul>
+      <div class="redes">
+        <a href="#"><i class="bi bi-search"></i></a>
+        <a href="https://www.facebook.com/AtleticodeMadrid/"><i class="bi bi-facebook"></i></a>
+        <a href="https://x.com/Atleti"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.instagram.com/atleticodemadrid/"><i class="bi bi-instagram"></i></a> <!--Links de las paginas oficiales del atletico de madrid-->
+        <a href="https://www.tiktok.com/@atleticodemadrid"><i class="bi bi-tiktok"></i></a>
+        <a href="https://www.youtube.com/@atleticodemadrid"><i class="bi bi-youtube"></i></a>
+      </div>
+   </nav>
+
+  </header>
+  <!--Seccion de partido lo que es proxima fecha y asi-->
+  <section id="secciones">
+     <div class="videos-container"> <!--Iframe importado de espn ['de youtube']-->
+        <iframe width="1000" height="500" src="https://www.youtube.com/embed/C-c5JIFAEQE?si=LPculaTgABetJPsK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div> 
+    <div class="partidos">
+          <h1>Próximos partidos</h1>
+
+          <p class="fecha">10 diciembre 2025</p>
+
+          <div class="partido">
+            <div class="equipo">
+              <img src="img/escudo.jfif" alt="">
+              <p>ATLETICO DE MADRID</p>
+            </div>
+
+            <span class="versus">VS</span>
+
+            <div class="equipo">
+              <img src="img/inter.webp" alt="">
+              <p>INTER DE MILAN</p>
+            </div>
+
+            <div class="equipo">
+              <img src="img/champions.webp" alt="">
+              <p>CHAMPIONS LEAGUE</p>
+            </div>
+          </div>
+
+          </div>
+
+        </div>
+
+    </section>
+    <!--Carrusel de la tienda con varios sections y varias clases-->
+    <section class="s2">
+        <section class="s2">
+      <h1>Tienda deportiva</h1>
+
+      <div class="carrusel_tienda">
+        
+        <div class="item">
+          <h2>Camiseta oficial</h2>
+          <img src="img/camiseta2.jfif" alt="">
+        </div>
+
+        <div class="item">
+          <h2>Camiseta oficial</h2>
+          <img src="img/camiseta1.jfif" alt="">
+        </div>
+
+        <div class="item">
+          <h2>Camisa tipo polo</h2>
+          <img src="img/camiseta3-.webp" alt="">
+        </div>
+
+        <div class="item">
+          <h2>Camisa para niño</h2>
+          <img src="img/camisetaniño.webp" alt="">
+        </div>
+
+      </div>
+
+      <div class="boton_tienda"> 
+        <a href="#">
+          <div class="boton">Ir a tienda</div>
+        </a>
+      </div>
+</section>
+ <!--Anuncio con section con clases definidas-->
+     </section>
+
+      <div class="anuncios">
+         <article class="producto">
+            <img src="img/equipodelatleti.webp" alt="">
+            <img src="img/equipoatle.webp" alt="">
+            <img src="img/cholo.webp" alt="">
+           <div class="producto_descripcion">
+             <p>
+                Mantente al dia colchonero 
+            </p>
+
+              <a href="#" class="boton_anuncio">Leer mas</a>
+           </div>
+          </article>
+        </div>
+       <!--Carrusel imagenes con clases definidas, con imagenes-->
+       <section id="carrusel">
+          <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">   <!--Carrusel imagenes con clases definidas, con imagenes basicamente fue sacado de bootstrap-->
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/campeon.avif" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="img/campeon.avif" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+       </section>
+    </section>
+
+  </section> 
+
+  <div class="cards-container">
+    <a href="#" class="card card-abonados">
+      <div class="overlay"></div>
+      <span class="card-title">ABONADOS</span>
+    </a>
+
+    <a href="#" class="card card-boleteria">
+      <div class="overlay"></div>
+      <span class="card-title">BOLETERIA</span>
+    </a>
+
+    <a href="#" class="card card-escuela">
+      <div class="overlay"></div>
+      <span class="card-title">ESCUELA</span>
+    </a>
+
+    <a href="#" class="card card-tiendas">
+      <div class="overl"></div>
+      <span class="card-title">TIENDAS</span>
+    </a>
+  </div>
+
+  <div class="atleti-container">
+    <h2 class="titulo-atleti">
+      Por esto peleamos en europa
+    </h2>
+
+    <div class="grid-titulos">
+      <div class="titulo-card">
+        <div class="titulo-numero-icon">
+          <span class="numero">11</span>
+        </div>
+        <p class="descripcion-titulo">Ligas españolas</p>
+      </div>
+      <div class="titulo-card">
+        <div class="titulo-numero-icon">
+          <span class="numero">10</span>
+        </div>
+        <p class="descripcion-titulo">Copas del Rey</p>
+      </div>
+      <div class="titulo-card">
+        <div class="titulo-numero-icon">
+          <span class="numero">3</span>
+        </div>
+        <p class="descripcion-titulo">Supercopas de españa</p>
+      </div>
+      <div class="titulo-card">
+        <div class="titulo-numero-icon">
+          <span class="numero">3</span>
+        </div>
+        <p class="descripcion-titulo">Uefa Europa League</p>
+      </div>
+      <div class="titulo-card">
+        <div class="titulo-numero-icon">
+          <span class="numero">3</span>
+        </div>
+        <p class="descripcion-titulo">Supercopas de europa</p>
+      </div>
+      <div class="titulo-card">
+        <div class="titulo-numero-icon">
+          <span class="numero">1</span>
+        </div>
+        <p class="descripcion-titulo">Copa Intercontinental</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="media-access-container">
+
+    <p class="mensaje-prensa">
+      Si eres periodista o trabajas en medios de comunicacion y necesitas material audiovisual de Atletico Madrid,
+      registrate con nosotros para acceder a este contenido
+    </p>
+
+    <div class="boton-registro-wrapper">
+      <a href="workmanager.html" class="boton-registro">
+        REGISTRARME
+      </a>
+    </div>
+  </div>
+  <!--Pie de pagina footer y overlay-->
+  <footer class="footer">
+   <div class="overlay"></div> <!--Overlay sirve sirve para colocar algo encima de otro elemento-->
+   <article>
+     <div class="siguenos">
+      <h1>SIGUENOS:</h1>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+     </div>
+    </article>
+  </footer>
+
+  <footer class="footer">
+   <div class="overlay"></div>
+   <article>
+     <div class="siguenos">
+      <h1>PATROCINADORES</h1>
+
+        <img src="img/logo_nike.png" alt="">
+        <img src="img/cocacola.png" alt="">
+        <img src="img/riyadh_footer.png" alt="">
+     </div>
+
+     <div class="siguenos">
+      <img src="img/caixabank_logo.png" alt="">
+      <img src="img/021_hyundai.png" alt="">
+      <img src="img/018_movistar_201920.png" alt="">
+      <img src="img/ComAve_footer.png" alt="">
+      <img src="img/kraken_footer_v2.png" alt="">
+      <img src="img/Footer Web.png" alt="">
+      <img src="img/mahou_footer.png" alt="">
+     </div>
+     <div class="patrocinadores">
+         <p>@ 2025 ATLETICO DE MADRID</p>
+     </div>
+    </article>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

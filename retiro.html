@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="retiro.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="entrevista-retiro-container">
+        <header class="entrevista-header">
+            <h1 class="titulo-principal">
+                Entrevista retiro | Gracias por tu huella
+            </h1>
+            <p class="subtitulo">
+                Queremos cerrar este ciclo de forma positiva y aprender de tu experiencia.
+            </p>
+        </header>
+
+        <div class="card-section mensaje-video-card">
+            <h2 class="card-titulo">Un mensaje para ti</h2>
+            <p class="card-descripcion">Tu retroalimentacion es clave para mejorar.</p>
+
+            <div class="video-callout">
+                <a href="https://youtu.be/hXsT8DqdFoE?si=Fn4cN8EtmVOnM-Dx" class="boton-video">
+                    VER VIDEO
+                </a>
+
+                <div class="checkbox-container">
+                    <input type="checkbox" id="visto-video">
+                    <label for="visto-video">He visto el video</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-section info-general-card">
+            <h2 class="card-titulo">Informacion General</h2>
+
+            <div class="campos-grupo">
+                <div class="campo">
+                    <label for="nombre-colaborador">Nombre del colaborador</label>
+                    <input type="text" id="nombre-colaborador"  class="input-linea">
+                </div>
+                <div class="campo">
+                    <label for="cargo">Cargo</label>
+                    <input type="text" id="cargo" class="input-linea">
+                </div>
+                <div class="campo">
+                    <label for="area-departamento">Area o departamento</label>
+                    <input type="text" id="area-departamento" class="input-linea">
+                </div>
+                <div class="campo-fecha">
+                    <label for="fecha-ingreso">Fecha de ingreso</label>
+                    <input type="date" id="fecha-ingreso" class="input-fecha" placeholder="mm/dd/yyyy">
+                </div>
+            </div>
+
+            <div class="campos-grupo">
+                <div class="campo-fecha">
+                    <label for="fecha-retiro">Fecha retiro</label>
+                    <input type="date" id="fecha-retiro" class="input-fecha" placeholder="ww/dd/yyyy">
+                </div>
+                <div class="campo">
+                    <label for="tipo-salida">Tipo salida <span class="requerido">*</span></label>
+                    <select id="tipo-salida" class="input-select">
+                        <option value="">Selecciona...</option>
+                        <option value="voluntario">Retiro voluntario</option>
+                        <option value="terminacion">Terminacion de Contrato</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-section experiencia-club-card">
+            <h2 class="card-titulo">Experiencia en el club</h2>
+            <div class="campos-grupo-experiencia">
+                <div class="campo-slider">
+                    <label for="experiencia-general">Experiencia general <span class="rango">(1 = Muy mala, 5 = Excelente)</span></label>
+
+                    <div class="slider-control">
+                        <input type="range" min="1" max="5" value="3" class="input-slider" id="experiencia-general">
+                    </div>
+                </div>
+                <div class="campo">
+                    <label for="alineacion-cultural">¿Te sentiste alineado con la cultura del futbol y entretenimiento?</label>
+                    <select name="alineacion-cultural" id="input-select">
+                        <option value="">Selecciona...</option>
+                        <option value="si">Si</option>
+                        <option value="no">No</option>
+                        <option value="parcialmente">Parcialmente</option>
+                    </select>
+                </div>
+            </div>
+            <div class="boton-envio-wrapper">
+                <button type="submit" class="boton-envio">
+                    ENVIAR RESPUESTA
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

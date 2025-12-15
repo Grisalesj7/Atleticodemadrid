@@ -1,0 +1,739 @@
+*{
+    box-sizing: border-box; /* Calcula el ancho y el alto*/
+}
+
+body{
+    background-color: black; /* fondo - definicion de colores*/
+    font-family: 'Oswald',sans-serif; /* Tipo de fuente*/
+    margin: 0; /*Distancia entre un elemento y los otros*/
+    padding: 0; /*Espacio dentro del elemento*/
+}
+/* Estilizacion de menus*/
+.l1{
+    background-color: #ec3d3d; 
+    width: 100%;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 1.4%;
+}
+
+.l2{
+    background-color: rgb(80, 71, 200);
+    width: 100%; 
+    padding: 0.5%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.l1 ul,
+.l2 ul{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+
+}
+.l1 ul li ,
+.l2 ul li {
+    list-style: none;
+}
+.l1 a{
+    color: white;
+    padding-left: 5px;
+    line-height: 20px;
+    border-left: 1px white solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.l2 a{
+    color: white;
+}
+ nav ul li a{
+   text-decoration: none;
+   display: inline-block;
+   margin-left: 15px;
+}
+#logo{
+    width: 100px;
+   
+}
+.titulo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    padding-left: 12px;
+    line-height: 20px; /*Sirve para controlar la altura*/
+    border-left: 4px solid white;
+}
+/* Video */
+.videos-container iframe{
+    width: 100%;
+}
+
+.titulo span{
+    display: block;
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase; /* Forma de letras*/
+}
+section > div {
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    color: rgb(14, 13, 13);
+}
+
+i {
+    color: white;
+}
+/*Redes sociales--*/
+.redes{
+    display: flex;
+    margin-left: auto;
+    gap: 12px;
+   padding: 20px;
+}
+.redes i{
+    font-size:  30px;
+}
+/*Seccion de partido-- contenedor*/
+.partidos{
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    width: 100%;
+    margin: auto;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+}
+.partidos h1{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+.fecha{
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 35px;
+    margin-top: 25px;
+    text-align: center;
+}
+.partido{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+.partido2{
+    display: flex;
+    justify-content: flex-end; 
+}
+.equipo{
+    display: flex; /*Normalmente se acomodan ya sean textos, contenedores y imagenes de forma horizontal*/
+    align-items: center; /*Alineacion vertical*/
+    gap: 15px;
+}
+.equipo img{
+    width: 60px; /*Define el ancho que en este caso esta en pixeles*/
+}
+.equipo p{
+    margin: 0; /*Espacio por fuera del elemento*/
+    font-size: 20px; /*Tamaño de la fuente*/
+}
+.versus{
+    font-size: 30px; /*Tamaño de la fuente*/
+     
+}
+.s2 h1 {
+    text-align: center; /*Centrar el texto*/
+    color: white; /*Color del  h1 en este caso titulo*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /*Fuente para el titulo*/
+
+}
+.s2 h2{
+   color: white; /*Color del h2 en este caso seria un subtitulo*/
+}
+/*Carrusel de la tienda*/
+.carrusel_tienda{
+   display: flex; 
+   gap: 20px;
+   overflow-x: auto;
+   scroll-snap-type: x mandatory;  /*basicamente el scroll es un encaje*/  
+   padding: 20px;
+   scrollbar-width: none;
+   justify-content: center;
+}
+/*Carrusel de la tienda scrollbar sirve para la barra de desplazamiento*/
+.carrusel_tienda::-webkit-scrollbar{
+   display: none;
+}
+.item{
+    min-width: 100px;
+    background: blue;
+    border-radius: 8px;
+    padding: 20px;
+    scroll-snap-align: start; 
+    flex-shrink: 0; /*Sirve para ver que tanto se puede encoger un contenedor*/ 
+    box-shadow:  0 4px 14px rgba(0,0,0,0.4);
+}
+.item img{
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto; 
+    display: block;
+    border-radius: 6px;
+}
+.boton_tienda{
+    display: block;
+    width: 200px;
+    margin: 15px auto;
+    background-color: blue;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+    
+}
+.boton_tienda a{
+    text-decoration: none; 
+    color: white;
+    
+}
+.tienda{  /*Basicamente los contenedores que estan en azul se hicieron con grid*/
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); /*Se le define cuantas columnas tendra el grid*/
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+.contenedor{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.contenedor img{
+    width: 100%;
+    max-width: 200px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    height: auto;
+}
+
+.contenedor h2{
+    color: #101311;
+   margin-bottom: 10px;
+   font-size: 20px;
+}
+.contenedor ul {
+    list-style: none;
+    padding: 0;
+}
+.contenedor ul li {
+    background-color: red;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.contenedor ul li :hover{
+    background-color: red;
+}
+/*Anuncio*/
+.anuncios{
+    min-height: 100px;
+    background-color: rgb(220, 33, 33);
+    padding: 10px;
+    margin: 20px auto;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.4);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.anuncios img{
+    width: 300px;
+    padding: 20px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: contain;
+    
+    border-radius: 8px;
+}
+.anuncios p{
+    color: white;
+}
+
+.boton_anuncio {
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 15px auto;
+    background-color: red;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.boton_anuncio a{
+    text-decoration: none;
+    color: white;
+}
+
+.cards-container{
+    display: flex;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 10px;
+    background-color: #e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card{
+    flex: 1;
+    min-height: 400px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.card-tittle{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    z-index: 2;
+    background-color: white;
+}
+
+.card-abonados{
+    background-image: url(img/campeon.avif);
+}
+
+.card-boleteria{
+    background-image: url(img/campeon.avif);
+}
+
+.card-escuela{
+    background-image: url(img/campeon.avif);
+}
+
+.card-tiendas{
+    background-image: url(img/campeon.avif);
+}
+
+.atleti-container{
+    background-color: #1a1a1a;
+    color: white;
+    padding: 30px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titulo-atleti{
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 10px;
+}
+
+.grid-titulos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.titulo-card{
+    background-color: #333;
+    background-image: repeating-linear-gradient(
+        -45deg
+        rgb(150, 45, 90)
+        rgb(150, 45,  90)
+        transparent 2px
+        transparent 6px
+    );
+
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 4px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.titulo-numero-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.numero{
+    font-size: 3em;
+    font-weight: 900;
+    line-height: 1;
+    margin-right: 5px;
+}
+
+.descripcion-titulo{
+    font-size: 0.9em;
+    font-weight: 700;
+    color: rgb(219, 51, 51);
+    margin-top: 5px;
+}
+
+.media-access-container{
+    background-color: #333;
+    color: white;
+    padding: 60px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.fotos-card-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+}
+
+.foto-card{
+    flex: 1;
+    max-width: 380px;
+    height: 400px;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    text-decoration: none;
+}
+
+.foto-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(189, 34, 34, 0.7);
+    z-index: 1;
+}
+
+.foto-card-tittle{
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    z-index: 2;
+}
+
+.card-idolos{
+    background-image: url(img/AlexBaena.webp);
+}
+
+.card-historicas{
+    background-image: url(img/atleti.jfif);
+}
+
+.mensaje-prensa{
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.boton-registro-wrapper{
+    margin-top: 20px;
+}
+
+.boton-registro{
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: rgb(161, 49, 49);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    border: 2px solid rgb(173, 38, 38);
+    transition: background-color 0.3s;
+}
+
+.boton-registro:hover{
+    background-color: rgb(147, 46, 46);
+}
+
+#carouselExampleAutoplaying .carousel-item img{
+    height: 400px !important; 
+    object-fit: cover !important; 
+}
+
+.producto{
+   display: flex;
+   justify-content: center;
+   background-color: blue;
+   align-items: center;
+   width: 100%;
+   min-height: 100px;
+   padding: 20px;
+   box-sizing: border-box;
+   border-radius: 10px;
+}
+.producto h1{
+    color: white;
+}
+#boleteria p{
+    text-align: center;
+    font-size: 20px;
+}
+#boleteria img{
+  display: block;
+  margin: 20px auto;
+  height: 300px;
+  max-width: 100%;
+  border-radius: 8px;
+    
+}
+/*Sedes*/
+.sedes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0 auto;
+
+}
+.sedes img{
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    background-size: cover;
+}
+/*Boleteria*/
+.boton_boleteria{
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 15px auto;
+    background-color: #1a873e;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.boton_boleteria a{
+    text-decoration: none;
+    color: white;
+}
+ 
+.mt-4{
+    text-align: center;
+    color:rgb(44, 87, 72);
+}
+label{
+    color: rgb(44, 87, 72);
+}
+/*Pie de pagina*/
+.footer{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    color: white;
+}
+
+.footer .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(245, 10, 10, 0.795);
+    z-index: 1;
+}
+
+.footer article{
+    position: relative; /*Permite mover un elemento respecto a su posicion normal*/
+    z-index: 2; /*Elementos que van encima y que van debajo*/
+}
+
+.footer .siguenos i{
+    font-size: 30px; /*Tamaño de la fuente*/
+    margin: 0 10px; /*Espacio por fuera de un elemento*/
+}
+.footer h1{
+   color: white; /*Color de la fuente*/
+   text-align: center; /*Centra el texto que en este caso es un titulo*/
+   position: relative; /*Permite mover un elemento respecto a su posicion normal*/
+   z-index: 2; /*Basicamente podemos mirar que elementos van encima y que elementos van abajo*/
+}
+
+/*Responsividad ------------------------- media querys*/
+
+@media (max-width: 600px){
+    .l1 ul, .l2 ul{
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    #logo{
+        width: 70px;
+    }
+
+}
+
+body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+    font-family: 'Oswald', sans-serif !important;
+}
+
+@media (max-width: 1100px){
+    .producto{
+        flex-direction: column;
+    }
+}
+@media (max-width: 900px){
+    .partido{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .versus{
+        font-size: 22px;
+    }
+    .equipo img{
+        width: 45px;
+    }
+}
+
+@media (max-width: 768px){
+    .l2{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #carouselExampleAutoplaying .carousel-item img{
+        height: 230px !important;
+    }
+
+    .item{
+        min-width: 180px;
+    }
+
+    .anuncios{
+        height: auto;
+        padding: 10px;
+    }
+    .anuncios img{
+        height: auto;
+        padding: 10px;
+    }
+
+    .footer{
+        height: 280px;
+    }
+}
+
+@media (max-width: 500px){
+
+    .l1, .l2{
+        padding: 10px;
+    }
+
+    .titulo span{
+        font-size: 18px;
+    }
+
+    .partidos{
+        padding: 20px;
+    }
+
+    .fecha{
+        font-size: 20px;
+    }
+
+    .item{
+        min-width: 140px;
+    }
+
+    #carouselExampleAutoplaying .carousel-item img{
+        height: 180px !important;
+    }
+
+    .footer{
+        height: 220px;
+    }
+}

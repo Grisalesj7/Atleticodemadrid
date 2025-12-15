@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="workmanager.css">
+    <title>ATLETICO DE MADRID</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">WorkManager</div>
+        <nav>
+            <a href="index.html">Incio</a>
+            <a href="Ayuda"></a>
+        </nav>
+        <a href="#" class="login-link">Iniciar sesion</a>
+    </header>
+
+    <div class="login-container">
+        <h1>Iniciar Sesion</h1>
+
+        <form action="login-form">
+            <label for="login">Login</label>
+            <input type="text" id="login" name="login">
+
+            <label for="clave">Clave</label>
+            <input type="password" id="clave" name="clave">
+
+            <label for="empresa">Empresa</label>
+            <select name="empresa" id="empresa">
+                <option value="atletico-madrid"></option>
+            </select>
+
+            <div class="remember-me">
+                <input type="checkbox" id="recordar" name="recordar">
+                <label for="recordar">¿Recordar Cuenta?</label>
+            </div>
+
+            <button type="submit" class="btn-login">Iniciar Sesion</button>
+
+            <div class="forgot-password">
+                ¿Olvido su contraseña? Haga click  <a href="#">Aqui</a>
+            </div>
+        </form>
+    </div>
+
+    <footer class="footer">
+        @ 2025 - WorkManager
+    </footer>
+
+    
+</body>
+</html>
